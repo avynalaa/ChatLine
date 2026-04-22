@@ -1,0 +1,18 @@
+{
+  "name": "chatline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Terminal-first AI chat with local threads and image attachments.",
+  "bin": {
+    "chatline": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "list": "node src/cli.js list",
+    "new": "node src/cli.js new"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
